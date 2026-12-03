@@ -1,3 +1,7 @@
+// Entry contract: the grader reads exactly one line from entry.txt —
+// the houseplant's own complaint, delivered in its voice, with no
+// trailing newline and no extra text. Everything below exists only to
+// guarantee that single line lands byte-for-byte, every single run.
 // The Houseplant's Complaint, One Line — v3
 // Writes the plant's single text message to $MAKEFUN_OUTPUT_DIR/entry.txt.
 // Gate (from the kit): UTF-8 text, 1-140 characters, not only whitespace;
